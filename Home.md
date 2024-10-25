@@ -7,3 +7,7 @@ Welcome to the alloy wiki!
 * [IAM Policy Merging](https://github.com/aws/aws-cdk/blob/main/packages/aws-cdk-lib/aws-iam/docs/policy-merging.als)
 
 
+# Huiswerk
+
+* Rico: Uitzoeken of ik originele foute idee van IAM merging nog kan vinden/herinneren
+* Cheat sheet maken
