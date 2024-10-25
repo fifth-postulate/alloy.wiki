@@ -11,3 +11,4 @@ Welcome to the alloy wiki!
 
 * Rico: Uitzoeken of ik originele foute idee van IAM merging nog kan vinden/herinneren
 * Cheat sheet maken
+* Daan: Voorbeeldje voor greedy contracten afroepen not the best!
