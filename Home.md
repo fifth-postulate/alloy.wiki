@@ -2,6 +2,8 @@ Welcome to the alloy wiki!
 
 # References
 
-* <https://www.hillelwayne.com/post/augmenting-agile/>
-* <https://github.com/aws/aws-cdk/blob/main/packages/aws-cdk-lib/aws-iam/docs/policy-merging.als>
+* [Notify/NotifyAll bug](https://www.hillelwayne.com/post/augmenting-agile/)
+* [Raft (met of zonder bug)](https://github.com/bradford-smith94/alloy-raft)
+* [IAM Policy Merging](https://github.com/aws/aws-cdk/blob/main/packages/aws-cdk-lib/aws-iam/docs/policy-merging.als)
+
 
